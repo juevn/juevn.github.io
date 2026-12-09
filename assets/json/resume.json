@@ -49,7 +49,7 @@
     }
   ],
   "interests": [
-    "Multi-hop and multi-modal information retrieval; retrieval for task-performing agents; long-context management; agent memory"
+    "Efficient inference for long-horizon tasks; context management; KV cache management"
   ],
   "work": [
     {

@@ -26,12 +26,6 @@ latest_posts:
 
 I am a Ph.D. student at [Data Systems Lab](https://dslab.postech.ac.kr/) @ Pohang University of Science and Technology (POSTECH), under the supervision of Professor [Wook-Shin Han](https://wscrony.github.io/).
 
-My research is on **multi-hop, multi-modal information retrieval**: finding evidence that is scattered across text, tables, and other modalities, where no single query retrieves everything a task needs.
+My research is on **efficient inference for long-horizon tasks**. When a model works through many steps, its context and its KV cache grow without bound, and what it carries forward comes to decide both what the work costs and whether it stays coherent.
 
-More broadly, I am interested in what retrieval should become when its consumer is an **agent carrying out a task** rather than a person reading through results. An agent needs the right evidence at the right step of its work, and has to decide for itself what to look for next. **Agent memory** connects naturally here — what an agent should keep from its own experience, and how that memory should be organized so it stays useful over long horizons instead of accumulating into noise.
-
-<!-- Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+I approach this at two levels. **Context management** asks what a model should retain, compress, or drop as its own history accumulates — a decision that has to be made before knowing exactly what the remaining steps will need. **KV cache management** asks the same question lower down: which cached states earn the memory they occupy, and when recomputing is cheaper than holding on.
