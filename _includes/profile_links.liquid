@@ -8,9 +8,7 @@
 {%- assign s = site.data.socials -%}
 <div class="profile-links">
   {%- if s.email %}
-    <a href="mailto:{{ s.email }}" class="btn btn-sm z-depth-0" role="button">
-      <i class="fa-solid fa-envelope"></i> Email
-    </a>
+    <a href="mailto:{{ s.email }}" class="btn btn-sm z-depth-0" role="button"> <i class="fa-solid fa-envelope"></i> Email </a>
   {%- endif %}
   {%- if s.scholar_userid %}
     <a

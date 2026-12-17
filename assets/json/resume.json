@@ -19,9 +19,7 @@
       "studyType": "Ph.D.",
       "startDate": "2025-09",
       "endDate": "present",
-      "highlights": [
-        "Advisor: Prof. Wook-Shin Han"
-      ]
+      "highlights": ["Advisor: Prof. Wook-Shin Han"]
     },
     {
       "institution": "Pohang University of Science and Technology (POSTECH)",
@@ -30,11 +28,7 @@
       "studyType": "B.S.",
       "startDate": "2021-02",
       "endDate": "2025-08",
-      "highlights": [
-        "Ranked 1st in the department",
-        "Graduated Summa Cum Laude",
-        "GPA: 4.04/4.3"
-      ]
+      "highlights": ["Ranked 1st in the department", "Graduated Summa Cum Laude", "GPA: 4.04/4.3"]
     },
     {
       "institution": "Technical University of Munich (TUM)",
@@ -43,23 +37,17 @@
       "studyType": "Exchange Student",
       "startDate": "2024-09",
       "endDate": "2025-02",
-      "highlights": [
-        "Achieved top grades in Deep Learning and NLP coursework"
-      ]
+      "highlights": ["Achieved top grades in Deep Learning and NLP coursework"]
     }
   ],
-  "interests": [
-    "Efficient inference for long-horizon tasks; context management; KV cache management"
-  ],
+  "interests": ["Efficient inference for long-horizon tasks; context management; KV cache management"],
   "work": [
     {
       "name": "SK hynix",
       "position": "Intern",
       "startDate": "2024-07",
       "endDate": "2024-08",
-      "highlights": [
-        "Mobile FTL Team — developed an AI model predicting user commands to improve flash translation layer performance"
-      ]
+      "highlights": ["Mobile FTL Team — developed an AI model predicting user commands to improve flash translation layer performance"]
     },
     {
       "name": "Data Systems Lab, POSTECH",
