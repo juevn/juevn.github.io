@@ -41,6 +41,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-accepted-at-neurips-2026-hi-q-hierarchical-evidence-guided-query-refinement-for-multi-hop-question-answering",
           title: '🔥 Our Paper accepted at NeurIPS 2026: “Hi-Q: Hierarchical Evidence-guided Query Refinement for...',
           description: "",
+          section: "News",},{id: "news-our-paper-accepted-at-iclr-2027-canopy-adaptive-granularity-evidence-compression-for-multimodal-rag",
+          title: '🔥 Our Paper accepted at ICLR 2027: “CANOPY: Adaptive-Granularity Evidence Compression for Multimodal...',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
