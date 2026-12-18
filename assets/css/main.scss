@@ -66,3 +66,8 @@ html[data-theme="dark"] img.preview[src*="canopy"] {
     }
   }
 }
+
+// Publication link buttons: the theme leaves these square; soften the corners.
+.publications ol.bibliography li .links a.btn {
+  border-radius: 6px;
+}
