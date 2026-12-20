@@ -72,10 +72,10 @@ html[data-theme="dark"] img.preview[src*="canopy"] {
   border-radius: 6px;
 }
 
-// Venue line under each publication. The theme leaves it at body colour in
-// italic, so it disappears between the bold title and the author list. Bold it
-// and drop the colour instead: going bolder in the same near-black would just
-// compete with the title.
+// Venue line under each publication. The theme renders it at body colour in
+// italic, which reads as an aside rather than as the venue. Drop the italic and
+// lower the colour instead, so the line is set apart from the title above it
+// without competing with it.
 .publications ol.bibliography li .periodical {
   color: #666;
 
@@ -84,7 +84,6 @@ html[data-theme="dark"] img.preview[src*="canopy"] {
     // above by inheritance.
     color: inherit;
     font-style: normal;
-    font-weight: 700;
   }
 }
 
