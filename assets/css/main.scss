@@ -80,6 +80,9 @@ html[data-theme="dark"] img.preview[src*="canopy"] {
   color: #666;
 
   em {
+    // The theme sets a colour on `em` itself, so it would not pick up the grey
+    // above by inheritance.
+    color: inherit;
     font-style: normal;
     font-weight: 700;
   }
