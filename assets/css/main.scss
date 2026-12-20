@@ -71,3 +71,20 @@ html[data-theme="dark"] img.preview[src*="canopy"] {
 .publications ol.bibliography li .links a.btn {
   border-radius: 6px;
 }
+
+// Venue line under each publication. The theme leaves it at body colour in
+// italic, so it disappears between the bold title and the author list. Bold it
+// and drop the colour instead: going bolder in the same near-black would just
+// compete with the title.
+.publications ol.bibliography li .periodical {
+  color: #666;
+
+  em {
+    font-style: normal;
+    font-weight: 700;
+  }
+}
+
+html[data-theme="dark"] .publications ol.bibliography li .periodical {
+  color: #aaa;
+}
